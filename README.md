@@ -1,2 +1,5 @@
 # loop-fmt
-Lightweight Swift utilities and helpers (loop-fmt)
+
+Lightweight `Swift` utilities maintained by @obsidiandriftx.
+
+- Focus: Web developer interested in simple tools and pragmatic development.
